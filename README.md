@@ -1,2 +1,2 @@
-# Viture_translation
+# VitureTranslation
 Translation requirements for Viture-related product documentation
